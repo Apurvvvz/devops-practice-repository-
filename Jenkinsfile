@@ -11,8 +11,8 @@ pipeline {
 
         stage('Checkout Code') {
             steps {
-                git branch: 'main',
-                    url: 'https://github.com/apurvvvz/nginx-cicd.git'
+                git branch: 'instark',
+                    url: 'https://github.com/Apurvvvz/devops-practice-repository-.git'
             }
         }
 
