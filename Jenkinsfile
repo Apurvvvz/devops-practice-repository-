@@ -4,7 +4,7 @@ pipeline {
     environment {
         IMAGE_NAME = "nginx-jenkins"
         CONTAINER_NAME = "nginx-container"
-        HOST_PORT = "8081"
+        HOST_PORT = "8082"
     }
 
     stages {
